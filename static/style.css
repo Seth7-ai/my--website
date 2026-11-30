@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ffe0eb, #f8c5d8, #fce8ef);
+    color: #492435;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    min-height: 480px;
+    padding: 40px 28px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(140, 49, 88, 0.16);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.heart {
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.small-title {
+    color: #d64d83;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 29px;
+    margin-bottom: 20px;
+    color: #8f315b;
+}
+
+#question {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.answers {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    position: relative;
+}
+
+button {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+    transform: scale(1.04);
+}
+
+.yes-btn {
+    background: #e84f89;
+    color: white;
+}
+
+.yes-btn:hover {
+    background: #cc3973;
+}
+
+.no-btn, .answer-btn {
+    background: #f8e1eb;
+    color: #813a59;
+}
+
+.no-btn:hover, .answer-btn:hover {
+    background: #f3c8da;
+}
+
+#progress {
+    margin-top: 28px;
+    color: #bd6b8b;
+    font-size: 13px;
+}
+
+#message {
+    margin-top: 18px;
+    min-height: 24px;
+    font-size: 15px;
+    color: #b83c71;
+    font-weight: 600;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 35px 22px;
+        min-height: 440px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    #question {
+        font-size: 17px;
+    }
+}
+
+
+.final-buttons {
+    position: relative;
+    min-height: 180px;
+    overflow: visible;
+}
+
+.runaway-no {
+    position: relative;
+    z-index: 10;
+    transition: left 0.15s ease, top 0.15s ease;
+}

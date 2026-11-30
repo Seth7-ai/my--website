@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Question For You ❤️</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <main class="container">
+        <div class="heart">💗</div>
+
+        <p class="small-title">Just For You myEsther 😉😉 </p>
+
+        <h1>A little game, to the most beautiful girl ever known...</h1>
+
+        <p id="question">
+            Is you ready to answer five very important questions? 👀
+        </p>
+
+        <div id="answers" class="answers">
+            <button id="startBtn" class="yes-btn">Let's play ❤️</button>
+        </div>
+
+        <p id="progress">Question 0 of 5</p>
+        <p id="message"></p>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
